@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ONE CARD that contains everything -->
+    <div class="password-card">
+        <!-- SECTION 1: Title -->
+        <div class="title-section">
+            <h1 class="main-title">Generate a</h1>
+            <h2 class="sub-title">random password</h2>
+            <p class="description">Never use an insecure password again.</p>
+        </div>
+        
+        <!-- SECTION 2: Input and Buttons -->
+        <div class="input-section">  
+            <input class="search-bar" type="text" id="passwordOutput" placeholder="Click Generate">
+            <div class="button-row">
+                <button class="btn" id="generate">🔏 Generate Passwords</button>
+                <button class="btn" id="copyButton">📋 Copy password</button>
+            </div>
+        </div>
+        
+        <!-- SECTION 3: Generator Options -->
+        <div class="generator-section">
+            <!-- RANGE SECTION inside -->
+            <div class="range-section">
+                <div class="range-header">
+                    <p class="password-length">Password Length</p>
+                    <span class="span-number" id="lengthValue">20</span>
+                </div>
+                <input class="max-length" type="range" id="lengthSlider" min="4" max="24" value="8">
+            </div>
+            
+            <!-- OPTIONS SECTION inside -->
+            <div class="options-section">
+                <p class="options-title">Include:</p>
+                <div class="options-grid">
+                    <div class="option">
+                        <label>
+                            <input type="checkbox" id="lowercaseCb" checked>
+                            <span class="option-label">a-z</span>
+                        </label>
+                    </div>
+                    <div class="option">
+                        <label>
+                            <input type="checkbox" id="uppercaseCb">
+                            <span class="option-label">A-Z</span>
+                        </label>
+                    </div>
+                    <div class="option">
+                        <label>
+                            <input type="checkbox" id="digitCb">
+                            <span class="option-label">0-9</span>
+                        </label>
+                    </div>
+                    <div class="option">
+                        <label>
+                            <input type="checkbox" id="specialsCb">
+                            <span class="option-label">!@#$%</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> <!-- End of ONE CARD -->
+    
+    <script src="script.js"></script>
+</body>
+</html>
